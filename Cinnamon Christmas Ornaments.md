@@ -5,7 +5,7 @@
 
 ## Ingredients
 - 2 cups cinnamon (approx 215 g)
-- 2 cups apple sauce (sweetened but not sure if this matters)
+- 2 cups apple sauce (sweetened but not sure if this matters) (approx 500 g)
 
 ## Procedure
 ### Bake the Ornaments
