@@ -24,7 +24,7 @@
 3. Sear brisket in roasting pan fat side down till brown (high heat on grill, 15 min)
 4. Flip and brown other side (15 min)
 5. Remove brisket from pan
-6. Using fat in pan salt and saute onions, carrots, celery until onion are translucent and start to brown (add additional neutral oil if needed).
+6. Using fat in pan salt and saute onions, carrots, celery until onions are translucent and start to brown. (Add additional neutral oil if needed).
 7. Add garlic and tomato paste for a few minutes until it darkens.
 8. Add paprika.  Cook for a minute.
 9. Add chicken broth, wine, tomatoes, herbs and bring to a simmer.  Scrape brown bits from pan.
@@ -41,3 +41,8 @@
 ## Notes
 Source: Grandma (Hazel’s Pot Roast/Brisket) and Cook’s Illustrated
 
+![image](.attachments/df6daa70289776a25c2b66a469bf7b6620d7b7b6.jpeg) 
+
+![image](.attachments/ef17e334555887f38142005b2f83f3aebbd6ce4d.jpeg) 
+
+![image](.attachments/b14131157b5ab2a9156849ec140533efb3e09f92.jpeg) 
