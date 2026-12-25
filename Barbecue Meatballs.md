@@ -4,7 +4,7 @@
 **Cook Time:** 2-4 hrs
 
 ## Ingredients
-- 1-1.5 lb frozen meatballs
+- 1-2 lb frozen meatballs
 - 1 cup grape jelly
 - 1 cup Sweet Baby Ray’s Barbecue Sauce
 
