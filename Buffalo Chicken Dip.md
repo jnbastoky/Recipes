@@ -6,7 +6,7 @@
 ## Ingredients
 - 4 cups / 24 oz chicken breasts (or cutlets)
 - 8 oz cream cheese, room temp
-- 3/4 cup  Buffalo sauce
+- 3/4 cup Buffalo sauce
 - 1 cup Ranch dressing
 - 8 oz shredded cheddar cheese
 
